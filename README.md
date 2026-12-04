@@ -1,3 +1,4 @@
+```text
 PendulumCalculator/
 ├── .mvn/                      # Maven wrapper (локальная версия Maven)
 ├── src/                       # Исходный код
